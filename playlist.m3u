@@ -1,4 +1,6 @@
 #EXTM3U
+#PLAYLIST:orxan
+
 #EXTINF:-1 tvg-id="SpaceTV.az" tvg-name="Space TV" group-title="Azərbaycan",Space TV
 http://erlyvideo.izone.az:80/spacetv/mono.m3u8
 
@@ -67,127 +69,105 @@ https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
 https://mahnitvonline.xyz/mahnitv/index.m3u8
 
 
+
 #EXTINF:-1 tvg-name="CBC Sport" group-title="Azərbaycan",CBC Sport
 http://flussonic.izone.az:80/cbcsporthd/mono.m3u8
 
 #EXTINF:-1 tvg-name="İdman Azərbaycan" group-title="Azərbaycan",İdman Azərbaycan
 http://flussonic.izone.az:80/idmanaz/mono.m3u8
 
-
 #EXTINF:-1 tvg-name="Sirius TV HD" group-title="Beynəlxalq",Sirius TV HD
 https://streamsat.siriushdtv-onlineclap.workers.dev/siriustvhd.m3u8
 
-#EXTINF:-1,TMB AZƏRBAYCAN
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-6857-0-knn879408-3-3559888050-1795702031-e128-rt2TaGMrgQST060yB7EVBVRfj-WkUcMatNX6RIgEylM/index.m3u8?ml=true
-#EXTINF:-1,Kanal7 türk
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-2502-0-knn879408-3-3559888050-1795702189-e128-DQeqTF6MXnX02aCiFr6bQQBCBplOsLM01kAtSekWlEw/index.m3u8?ml=true
-#EXTINF:-1,Kanal D
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-2578-0-knn879408-3-3559888050-1795702236-e128-18SMy8zPXu53SZy-cAT097bG9S5EKa4QaSDEM5q4w-Y/index.m3u8?ml=true
-#EXTINF:-1,Atv avrupa
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-2564-0-knn879408-3-3559888050-1795702337-e128-1yIi6vOCDFx9wWx3uXQARNKPolot_P2G2Xdqng6Zjn0/index.m3u8?ml=true
-#EXTINF:-1,Tv8.5
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-2587-0-knn879408-3-3559888050-1795702375-e128-Z6YO6GSrRobidxgbOG1TQ9P3nBtfgl04ilcuC53lQq8/index.m3u8?ml=true
-#EXTINF:-1,Tv8
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-2540-0-knn879408-3-3559888050-1795702405-e128-YR3fumYzLhMoA4WCxrff9COq10Sn7eXajt9p3s1TnKc/index.m3u8?ml=true
-#EXTINF:-1,A2
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-2505-0-knn879408-3-3559888050-1795702444-e128-_eP4hPRIqKCxLJBMuEL6pTJ-VhYGHZmCRP-X--ABVBo/index.m3u8?ml=true
-#EXTINF:-1,Show tv
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-2582-0-knn879408-3-3559888050-1795702473-e128-hLO0ZqsYATuJekFnatTp64q7eU0I9DThpf8tTdG6mv4/index.m3u8?ml=true
-#EXTINF:-1,Show max
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-6542-0-knn879408-3-3559888050-1795702520-e128-cIX14DBbnVf-fbhiIo4gMIztI4-IJ8406rp8w0h5XIc/index.m3u8?ml=true
-#EXTINF:-1,Star rv
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-2570-0-knn879408-3-3559888050-1795702561-e128-l8BzAbJY0fqYDs9N8w8N9B6MdLq99dGG1K_AosgUvPo/index.m3u8?ml=true
-#EXTINF:-1,Animal Planet HD
-https://stream2.katv1.platform24.tv/mbrjwt/9e8b45204b74daf8e340fcc0dd12895a28816433-175-0-knn879408-3-3559887026-1795716630-e128-6xZ4j_YniVgoCtY-XiZhZXgxfbWRepu_C4UD4kVAcn0/1500.m3u8?pid=258
-#EXTINF:-1,Здоровое ТВ
-https://stream2.katv1.platform24.tv/mbrjwt/9e8b45204b74daf8e340fcc0dd12895a28816433-99-0-knn879408-3-3559887026-1795716886-e128-0kZ38nY7bZ6CtcCS2XeNjiwDgXdj3Kl_xdmCCMCFNUk/3.m3u8?pid=261
-#EXTINF:-1,Лапки Live
-https://stream2.katv1.platform24.tv/mbrjwt/9e8b45204b74daf8e340fcc0dd12895a28816433-78-0-knn879408-3-3559887026-1795716764-e128-XIuD0NBaZS2S6Q5C7S5iFZMgSlB2Mn26Bp_ZzertP1c/3.m3u8?pid=261
-#EXTINF:-1,viju History
-https://stream2.katv1.platform24.tv/mbrjwt/9e8b45204b74daf8e340fcc0dd12895a28816433-78-0-knn879408-3-3559887026-1795716764-e128-XIuD0NBaZS2S6Q5C7S5iFZMgSlB2Mn26Bp_ZzertP1c/1.m3u8?pid=256
-#EXTINF:-1,viju+ Planet HD
-https://stream1.katv1.platform24.tv/mbrjwt/9e8b45204b74daf8e340fcc0dd12895a28816433-197-0-knn879408-3-3559887026-1795716713-e128-8A8UPVnQFCEusqhdU_3Eq2eG1uYDw0_Aow_fK1muJH8/index.m3u8?ml=true
-#EXTINF:-1,A media 2
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-261-0-knn879408-3-3559888050-1795702632-e128-KAVL_V_GukQd6h1ltNQ3kpNzPecDdP7cjfEG5-2J4t8/3.m3u8?pid=261
-#EXTINF:-1,Star family
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-8694-0-knn879408-3-3559888050-1795702693-e128-z7WZD6VnqBB928FGzAkjp_Au2P-VgAgCUwogXhoaNpE/index.m3u8?ml=true
-#EXTINF:-1,Star sinema
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-8533-0-knn879408-3-3559888050-1795702744-e128-Y4qKE2Ti27n_ZDq-eQOZ_F4AVCOjn_vPenpmak9Cbrc/index.m3u8?ml=true
-#EXTINF:-1,Kino living
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-7272-0-knn879408-3-3559888050-1795702773-e128-Ne0g91X4UJwngQvjv5X4UTA8cTWFKHkcnJaPh5c1394/index.m3u8?ml=true
-#EXTINF:-1,Cinema
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-223-0-knn879408-3-3559888050-1795702818-e128-zb1vQjfuai5Nqx0ArRybIKg8FF0QdEeks7a7U3x6CLs/3.m3u8?pid=261
-#EXTINF:-1,Bollywood
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-223-0-knn879408-3-3559888050-1795702818-e128-zb1vQjfuai5Nqx0ArRybIKg8FF0QdEeks7a7U3x6CLs/3.m3u8?pid=261
-#EXTINF:-1,Hollywood
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-176-0-knn879408-3-3559888050-1795702884-e128-0o5zb7F_sGDMrnpEdc-C8fFRcsGhijD4T4NmfygVmek/1500.m3u8?pid=261
-#EXTINF:-1,Lillozna
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-176-0-knn879408-3-3559888050-1795702884-e128-0o5zb7F_sGDMrnpEdc-C8fFRcsGhijD4T4NmfygVmek/1500.m3u8?pid=261
-#EXTINF:-1,Lillozna 2
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-176-0-knn879408-3-3559888050-1795702884-e128-0o5zb7F_sGDMrnpEdc-C8fFRcsGhijD4T4NmfygVmek/1500.m3u8?pid=261
-#EXTINF:-1,Proman
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-176-0-knn879408-3-3559888050-1795702884-e128-0o5zb7F_sGDMrnpEdc-C8fFRcsGhijD4T4NmfygVmek/1500.m3u8?pid=261
-#EXTINF:-1,Dedektiv
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-176-0-knn879408-3-3559888050-1795702884-e128-0o5zb7F_sGDMrnpEdc-C8fFRcsGhijD4T4NmfygVmek/1500.m3u8?pid=261
-#EXTINF:-1,Beztesele
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-176-0-knn879408-3-3559888050-1795702884-e128-0o5zb7F_sGDMrnpEdc-C8fFRcsGhijD4T4NmfygVmek/1500.m3u8?pid=261
-#EXTINF:-1,Kino sivedeniya
-https://stream1.katv1.platform24.tv/mbrjwt/4a8cd99eeee718cad87523003b0795e86e8285f2-11-0-knn879408-3-3559887026-1795713128-e128-qH_7UIix6LilnzoAFvwgl42GAcbgRWpmgyoCqZSVbtg/2.m3u8?pid=256
-#EXTINF:-1,Mujisqoekino
-https://stream2.katv1.platform24.tv/mbrjwt/4a8cd99eeee718cad87523003b0795e86e8285f2-209-0-knn879408-3-3559887026-1795713368-e128-_0sZF8-u6UmWbpmpAuQRLr0znBAs650UXda0KywKmQQ/3.m3u8?pid=261
-#EXTINF:-1,Kino tv
-https://stream1.katv1.platform24.tv/mbrjwt/4a8cd99eeee718cad87523003b0795e86e8285f2-388-0-knn879408-3-3559887026-1795713433-e128-mwQ8uUWjxiqVawvJ_iQBXM9Fb2LKuSnwzmv2OXK7dUg/1500.m3u8
-#EXTINF:-1,Kinopokaz
-https://stream1.katv1.platform24.tv/mbrjwt/4a8cd99eeee718cad87523003b0795e86e8285f2-129-0-knn879408-3-3559887026-1795713465-e128-BRQvE7eNCsM4-wh3tLNQRHs_ZSLCLLv9CQ95yMRH61s/3.m3u8?pid=261
-#EXTINF:-1,Kinomix
-https://stream1.katv1.platform24.tv/mbrjwt/59115f583bd041942e56173813de9cda82f8a3b3-167-0-knn879408-3-3559887026-1795713871-e128-9qN2D3I-7JwL3LbhwiaqVJMWjIBbcUk6_0yPRbtML10/3.m3u8?pid=261
-#EXTINF:-1,TNT TV
-https://stream1.katv1.platform24.tv/mbrjwt/2aaeca377c7e762521348160b8fee8c3445ca813-86-0-knn879408-3-3559887026-1795714186-e128-uYqVn1OrxnQIkrTdEvZHNEVVNsYXA33RTdM8vZC4aaY/index.m3u8?ml=true
-#EXTINF:-1,NTV
-https://stream1.katv1.platform24.tv/mbrjwt/2aaeca377c7e762521348160b8fee8c3445ca813-4-0-knn879408-3-3559887026-1795714274-e128-L6CNiLfqEiDVySEbQEIRoCjGS5dVlosZx3VxJMwhBbo/index.m3u8?ml=true
-#EXTINF:-1,TNT4
-https://stream1.katv1.platform24.tv/mbrjwt/2aaeca377c7e762521348160b8fee8c3445ca813-41-0-knn879408-3-3559887026-1795714354-e128-2xq-okrqgu40IT_uMnGGpArFsz7v3BnUwA5NfVM2Uzg/index.m3u8?ml=true
-#EXTINF:-1,5 KANAL
-https://stream2.katv1.platform24.tv/mbrjwt/2aaeca377c7e762521348160b8fee8c3445ca813-169-0-knn879408-3-3559887026-1795714436-e128-AlilBpct6LpU0LFsqAJXQxVd_lKRaocq1yfjrrrvLgw/index.m3u8?ml=true
-#EXTINF:-1,CH tv
-https://stream2.katv1.platform24.tv/mbrjwt/2aaeca377c7e762521348160b8fee8c3445ca813-109-0-knn879408-3-3559887026-1795714507-e128-sLIZiYljxN_xLF0Qla6UpkLusKcwJBfonnO9j3y5NZE/index.m3u8?ml=true
-#EXTINF:-1,Domaşnia tv
-https://stream1.katv1.platform24.tv/mbrjwt/2aaeca377c7e762521348160b8fee8c3445ca813-4953-0-knn879408-3-3559887026-1795714543-e128-DZYBVnuGY-ZQ29vcB4XsUZIYVmq4rvbvd5NzLwJiSL8/1500.m3u8
-#EXTINF:-1,Yo tv
-https://stream2.katv1.platform24.tv/mbrjwt/2aaeca377c7e762521348160b8fee8c3445ca813-298-0-knn879408-3-3559887026-1795714608-e128-yM7EZqyj7_3LNWlRMrxFzvseaistDd6ZhOaRfwSgB3Q/index.m3u8?ml=true
-#EXTINF:-1,Petro tv
-https://stream2.katv1.platform24.tv/mbrjwt/2aaeca377c7e762521348160b8fee8c3445ca813-87-0-knn879408-3-3559887026-1795714652-e128-uyLw7SlonfIOVqZBAN2eOFyo9tzCGJlyv1DzsMYH0t8/1.m3u8?pid=256
-#EXTINF:-1,Tvşu
-https://stream1.katv1.platform24.tv/mbrjwt/f8a5465c21f924082979869dbe7d930d72d6a263-3-0-knn879408-3-3559888050-1795714848-e128-r2L1F4pG-KDIJNRwFDjin9P2WkkZ0RrxsPlS3RDQqYc/index.m3u8?ml=true
-#EXTINF:-1,NST tv
-https://stream2.katv1.platform24.tv/mbrjwt/f8a5465c21f924082979869dbe7d930d72d6a263-93-0-knn879408-3-3559888050-1795714935-e128-xCEKF0CurYJlxpT3YWAQrp_oAo3o2tF95dEQ2Lq86mo/2.m3u8?pid=256
-#EXTINF:-1,Tv3
-https://stream2.katv1.platform24.tv/mbrjwt/f8a5465c21f924082979869dbe7d930d72d6a263-93-0-knn879408-3-3559888050-1795714935-e128-xCEKF0CurYJlxpT3YWAQrp_oAo3o2tF95dEQ2Lq86mo/3.m3u8?pid=261
-#EXTINF:-1,Kvadrat tv
-https://stream1.katv1.platform24.tv/mbrjwt/f8a5465c21f924082979869dbe7d930d72d6a263-2627-0-knn879408-3-3559888050-1795715103-e128-Qz5fTYXgqSjc0bP2IdayJtVC44hWBSHP6wHAIIk2nJY/1500.m3u8?pid=258
-#EXTINF:-1,Nauka tv
-https://stream2.katv1.platform24.tv/mbrjwt/72a9aed67a54631ce6a6488a3c3641209fcd1c08-155-0-knn879408-3-3559888050-1795715231-e128-B0dJf-2R6oQG8eHz1YJgqMTkZPrUfkgsDdkvOFh6VdQ/index.m3u8?ml=true
-#EXTINF:-1,Kıno pireyra
-https://stream1.katv1.platform24.tv/mbrjwt/72a9aed67a54631ce6a6488a3c3641209fcd1c08-183-0-knn879408-3-3559888050-1795715386-e128-4BdloqHT6vpx2h1LUhKBzlqJ_wFebkR3sZJUS2BtkzA/2.m3u8?pid=256
-#EXTINF:-1,Загородная жизнь
-https://stream1.katv1.platform24.tv/mbrjwt/72a9aed67a54631ce6a6488a3c3641209fcd1c08-385-0-knn879408-3-3559888050-1795715499-e128-VQ2sP06lMbpCal2xpEH-hp06_7ZuYDTqM3CW9htgQvE/index.m3u8?ml=true
-#EXTINF:-1,История
-https://stream2.katv1.platform24.tv/mbrjwt/72a9aed67a54631ce6a6488a3c3641209fcd1c08-273-0-knn879408-3-3559888050-1795715588-e128-3KnAW5WlxYWIcmUb6LuXb6Pc4TpHcegcqj0iC7XpGIg/index.m3u8?ml=true
-#EXTINF:-1,Дорама
-https://stream1.katv1.platform24.tv/mbrjwt/72a9aed67a54631ce6a6488a3c3641209fcd1c08-4095-0-knn879408-3-3559888050-1795715729-e128-0fKNkCnGYxw0RuNlByyGnVvSgMY8YuDfIEV72UcWmig/1500.m3u8?pid=258
-#EXTINF:-1,Мосфильм
-https://stream2.katv1.platform24.tv/mbrjwt/72a9aed67a54631ce6a6488a3c3641209fcd1c08-4875-0-knn879408-3-3559888050-1795715802-e128-5xq6FRSJG8eHk34zHLd4AMmMgpWL0olpqZYV0xvNlfs/index.m3u8?ml=true
-#EXTINF:-1,Bridge Hits
-https://stream1.katv1.platform24.tv/mbrjwt/06b67e64e42d1bd1745efc598321b90d2c19fa39-72-0-knn879408-3-3559887026-1795715930-e128-SVPZQ8UnFupEbQAtTFm2sibWDcY4ZafDPBCXzyvBWjw/index.m3u8?ml=true
-#EXTINF:-1,Setanta Sports 1 HD
-https://stream2.katv1.platform24.tv/mbrjwt/06b67e64e42d1bd1745efc598321b90d2c19fa39-4300-0-knn879408-3-3559887026-1795716052-e128-5RfmWUWivabF_QST31NCgEUMWVXa3w0knP6lFxEadQA/1500.m3u8?pid=258
-#EXTINF:-1,Setanta Sports 2 HD
-https://stream2.katv1.platform24.tv/mbrjwt/06b67e64e42d1bd1745efc598321b90d2c19fa39-4301-0-knn879408-3-3559887026-1795716123-e128-QT9pBOrS9xEw2-EVpqSoXXMb4l9Lvki2s1YkK3WcRyc/1500.m3u8?pid=258
-#EXTINF:-1,TVNET Sport
-https://stream2.katv1.platform24.tv/mbrjwt/06b67e64e42d1bd1745efc598321b90d2c19fa39-3325-0-knn879408-3-3559887026-1795716222-e128-e-qgOLdI2YtakyYHn00eOzF7xo9fLgMbgn9qnUU5LGQ/index.m3u8?ml=true
-#EXTINF:-1,Sport TV HD
-https://stream2.katv1.platform24.tv/mbrjwt/06b67e64e42d1bd1745efc598321b90d2c19fa39-8663-0-knn879408-3-3559887026-1795716299-e128-y37xSY5nFy2OQvRBoqvk5sHHtm-SJj5zF1zWqP1EM58/index.m3u8?ml=true
-#EXTINF:-1,Setanta Sports hd
-https://stream2.katv1.platform24.tv/mbrjwt/06b67e64e42d1bd1745efc598321b90d2c19fa39-8616-0-knn879408-3-3559887026-1795716395-e128-ThhDI6XMMUvaDYOKYGM1HHHS8w1DXUjBnetXIPwS3zs/1500.m3u8?pid=258
-#EXTINF:-1,МАТЧ! Планета
-https://stream2.katv1.platform24.tv/mbrjwt/9e8b45204b74daf8e340fcc0dd12895a28816433-14-0-knn879408-3-3559887026-1795716568-e128-Fld5lktqin-NxGn7BSrP4RnIHZ7CB1M79p_xGghZTI8/index.m3u8?ml=true
+#EXTINF:-1 tvg-name="NOW TV" group-title="Türkiyə",NOW TV
+http://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+
+#EXTINF:-1 tvg-name="A2 TV" group-title="Türkiyə",A2 TV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+
+#EXTINF:-1 tvg-name="TRT 1" group-title="Türkiyə",TRT 1
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web
+
+#EXTINF:-1 tvg-name="Kanal D" group-title="Türkiyə",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?app=kanald_web
+
+#EXTINF:-1 tvg-name="Star TV" group-title="Türkiyə",Star TV
+https://dogus.daioncdn.net/startv/startv.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9
+
+#EXTINF:-1 tvg-name="Show TV" group-title="Türkiyə",Show TV
+http://ciner.daioncdn.net/showtv/showtv_1080p.m3u8
+
+#EXTINF:-1 tvg-name="ATV Türkiyə" group-title="Türkiyə",ATV Türkiyə
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+
+
+#EXTINF:-1 tvg-name="Kanal 7" group-title="Türkiyə",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+
+#EXTINF:-1 tvg-name="Euro D" group-title="Türkiyə",Euro D
+http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Beyaz TV" group-title="Türkiyə",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+
+#EXTINF:-1 tvg-name="Cine 5" group-title="Türkiyə",Cine 5
+https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
+
+#EXTINF:-1 tvg-name="Radyo Telekom 2" group-title="Radio və TV",Radyo Telekom 2
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+
+#EXTINF:-1 tvg-name="SDM TV" group-title="Türkiyə",SDM TV
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="Cine Plus Yeşilçam" group-title="Türkiyə",Cine Plus Yeşilçam
+http://cineplus-yesilcam.supersatadmin.workers.dev/cineplusyesilcam.m3u8
+
+#EXTINF:-1 tvg-name="Cine 1" group-title="Türkiyə",Cine 1
+http://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+
+#EXTINF:-1 tvg-name="Stream 182" group-title="Digər",Stream 182
+http://stream.mcquack.net/182/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 200" group-title="Digər",Stream 200
+http://stream.mcquack.net/200/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 107" group-title="Digər",Stream 107
+http://stream.mcquack.net/107/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 171" group-title="Digər",Stream 171
+http://stream.mcquack.net/171/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 278" group-title="Digər",Stream 278
+http://stream.mcquack.net/278/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 170" group-title="Digər",Stream 170
+http://stream.mcquack.net/170/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Stream 64" group-title="Digər",Stream 64
+http://stream.mcquack.net/64/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 133" group-title="Digər",Stream 133
+http://stream.mcquack.net/133/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 265" group-title="Digər",Stream 265
+http://stream.mcquack.net/265/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 126" group-title="Digər",Stream 126
+http://stream.mcquack.net/126/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 221" group-title="Digər",Stream 221
+http://stream.mcquack.net/221/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 104" group-title="Digər",Stream 104
+http://stream.mcquack.net/104/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 385" group-title="Digər",Stream 385
+http://stream.mcquack.net/385/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 108" group-title="Digər",Stream 108
+http://stream.mcquack.net/108/index.m3u8
+
+#EXTINF:-1 tvg-name="Stream 236" group-title="Digər",Stream 236
+http://stream.mcquack.net/236/index.m3u8
+
